@@ -122,7 +122,7 @@ export default function AssignmentModal({
           {/* Volunteer Selection */}
           <div className="mb-6">
             <label className="block text-sm font-medium text-muted-foreground mb-2">
-              Select Volunteer
+              Select your name
             </label>
             <select 
               className="input-apple" 

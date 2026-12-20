@@ -154,7 +154,7 @@ export default function AssignmentModal({
             marginBottom: '8px',
             fontWeight: 600
           }}>
-            Select Volunteer
+            Select your name
           </label>
           <select 
             className="input"
